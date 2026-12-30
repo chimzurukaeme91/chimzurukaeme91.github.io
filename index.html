@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chimzurukaeme | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #172033;
+    line-height: 1.7;
+}
+
+header {
+    background: #101d35;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 500px;
+    padding: 100px 8%;
+    background: linear-gradient(135deg, #101d35, #1e3a5f);
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #dbeafe;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #38bdf8;
+    color: #101d35;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.button:hover {
+    background: white;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 35px;
+    color: #101d35;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #526174;
+}
+
+.skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border: 1px solid #e2e8f0;
+}
+
+.card h3 {
+    color: #1e3a5f;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+#skills {
+    background: #eef4fa;
+}
+
+#education {
+    background: #eef4fa;
+}
+
+.education-box {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-left: 4px solid #38bdf8;
+    border-radius: 6px;
+}
+
+#contact {
+    background: #101d35;
+    color: white;
+    text-align: center;
+}
+
+#contact .section-title {
+    color: white;
+}
+
+#contact p {
+    margin-bottom: 15px;
+    color: #dbeafe;
+}
+
+.contact-links a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 10px;
+    display: inline-block;
+}
+
+footer {
+    background: #091426;
+    color: #94a3b8;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+@media(max-width: 650px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CHIMZURUKAEME.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p>WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Chimzurukaeme</span></h1>
+
+        <p>
+            A Computer Science student, aspiring technology professional,
+            and lifelong learner passionate about technology,
+            research, creativity, and problem-solving.
+        </p>
+
+        <a href="#projects" class="button">Explore My Work</a>
+        <a href="#contact" class="button">Contact Me</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            My name is Orji Success Chimzurukaeme.
+            I am a Computer Science student with an interest in
+            technology, digital innovation, and continuous learning.
+
+            I enjoy exploring new ideas, conducting research,
+            solving problems, and developing practical skills.
+
+            I am currently building my knowledge in computer science
+            while exploring opportunities in virtual assistance,
+            content writing, research, and other digital fields.
+
+            My goal is to keep learning, gain practical experience,
+            and contribute meaningfully to projects and organizations.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="card">
+            <h3>Research</h3>
+            <p>Finding, gathering, and organizing useful information.</p>
+        </div>
+
+        <div class="card">
+            <h3>Problem Solving</h3>
+            <p>Approaching challenges logically and finding solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Communication</h3>
+            <p>Sharing information and communicating effectively.</p>
+        </div>
+
+        <div class="card">
+            <h3>Time Management</h3>
+            <p>Organizing tasks and managing time effectively.</p>
+        </div>
+
+        <div class="card">
+            <h3>C Programming</h3>
+            <p>Learning programming concepts and developing practical programs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Teamwork</h3>
+            <p>Working collaboratively and learning from others.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="card">
+            <h3>C Programming Projects</h3>
+            <p>
+                Academic programming exercises focused on
+                problem-solving and fundamental programming concepts.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>
+                A personal website created to showcase my skills,
+                educational background, projects, and professional interests.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Online Voting System</h3>
+            <p>
+                An academic project concept focused on developing
+                a secure online voting system for Student Union
+                Government elections.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-box">
+        <h3>National Diploma (ND) - Computer Science</h3>
+        <p>Dr. Ogbonnaya Onu Polytechnic</p>
+        <p>Currently studying</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p>
+        I am open to learning opportunities,
+        professional connections, and collaborations.
+    </p>
+
+    <div class="contact-links">
+
+        <a href="https://www.linkedin.com/in/chimzurukaeme-undefined-59a601419"
+        target="_blank">LinkedIn</a>
+
+        <a href="https://github.com/chimzurukaeme91"
+        target="_blank">GitHub</a>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Chimzurukaeme. All Rights Reserved.</p>
+    <p>Designed and developed by Chimzurukaeme.</p>
+</footer>
+
+</body>
+</html>
